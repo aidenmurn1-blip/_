@@ -12,7 +12,8 @@
 "intro": false,
 "title": "Banana Bar Crawl Video Ad Post",
 "type": "video/mp4",
-"file": "media/dfc08ac2754d8946c5dd430f2728dac9.mp4"
+"file": "media/dfc08ac2754d8946c5dd430f2728dac9.mp4",
+"order": 5
 },
 {
 "asset": "19eecd25833dfc25ace274195201018c",
@@ -26,7 +27,8 @@
 "intro": false,
 "title": "\"My hair is cooked\": sea salt spray",
 "type": "video/mp4",
-"file": "media/19eecd25833dfc25ace274195201018c.mp4"
+"file": "media/19eecd25833dfc25ace274195201018c.mp4",
+"order": 7
 },
 {
 "asset": "9677c0541b1b448a0f8f22e710b338a9",
@@ -40,7 +42,8 @@
 "intro": false,
 "title": "FASE Burning Questions (short version)",
 "type": "video/mp4",
-"file": "media/9677c0541b1b448a0f8f22e710b338a9.mp4"
+"file": "media/9677c0541b1b448a0f8f22e710b338a9.mp4",
+"order": 4
 },
 {
 "asset": "3ee59e93bee0e51aaf28e5e80550615d",
@@ -68,7 +71,8 @@
 "intro": false,
 "title": "PACSUN JEANS",
 "type": "video/mp4",
-"file": "media/9a7f2f4c3ab410754290a36893b2a81c.mp4"
+"file": "media/9a7f2f4c3ab410754290a36893b2a81c.mp4",
+"order": 10
 },
 {
 "asset": "fce7195713a43af8d2877873243d89d2",
@@ -81,7 +85,8 @@
 "id": "wmxnntzj2sh9c",
 "title": "Lunch & Learn Wider Flyer",
 "type": "image/jpeg",
-"file": "media/fce7195713a43af8d2877873243d89d2.jpg"
+"file": "media/fce7195713a43af8d2877873243d89d2.jpg",
+"order": 6
 },
 {
 "asset": "6a6af76ecf8c07fe2416cece43249076",
@@ -94,7 +99,8 @@
 "id": "wmxnnuv2htexx",
 "title": "Resume Builder Map",
 "type": "image/png",
-"file": "media/6a6af76ecf8c07fe2416cece43249076.png"
+"file": "media/6a6af76ecf8c07fe2416cece43249076.png",
+"order": 9
 },
 {
 "asset": "2a8f3f79d5bb8c660eec0211345c907f",
@@ -107,7 +113,8 @@
 "id": "wmxno1eukh9dz",
 "title": "Fall Festival Celebration Flyer",
 "type": "image/png",
-"file": "media/2a8f3f79d5bb8c660eec0211345c907f.png"
+"file": "media/2a8f3f79d5bb8c660eec0211345c907f.png",
+"order": 3
 },
 {
 "asset": "4257628cfac81437aecb20711bf2a88d",
@@ -120,7 +127,8 @@
 "id": "wmxno201y55vl",
 "title": "SAVE THE DATE FASE HOMECOMING",
 "type": "image/png",
-"file": "media/4257628cfac81437aecb20711bf2a88d.png"
+"file": "media/4257628cfac81437aecb20711bf2a88d.png",
+"order": 11
 },
 {
 "asset": "4137962da840d5b05d1e568e929c0bc0",
@@ -133,7 +141,8 @@
 "id": "wmxno280btihv",
 "title": "ClassRoomSecretsFlyer",
 "type": "image/jpeg",
-"file": "media/4137962da840d5b05d1e568e929c0bc0.jpg"
+"file": "media/4137962da840d5b05d1e568e929c0bc0.jpg",
+"order": 13
 },
 {
 "asset": "57a059659523e4f1be2c629a1693cb31",
@@ -147,7 +156,8 @@
 "intro": false,
 "title": "Banana Bar Crawl Partnership",
 "type": "image/png",
-"file": "media/57a059659523e4f1be2c629a1693cb31.png"
+"file": "media/57a059659523e4f1be2c629a1693cb31.png",
+"order": 8
 },
 {
 "asset": "89859777d8d0f9e26d5d9633e1951b1e",
@@ -161,7 +171,8 @@
 "intro": false,
 "title": "New PacSun drop: $20 jeans",
 "type": "video/mp4",
-"file": "media/89859777d8d0f9e26d5d9633e1951b1e.mp4"
+"file": "media/89859777d8d0f9e26d5d9633e1951b1e.mp4",
+"order": 12
 },
 {
 "asset": "e6788f3a3f8f02d6cabc50a007c21272",
@@ -175,7 +186,8 @@
 "intro": false,
 "title": "New electrolytes just dropped",
 "type": "video/mp4",
-"file": "media/e6788f3a3f8f02d6cabc50a007c21272.mp4"
+"file": "media/e6788f3a3f8f02d6cabc50a007c21272.mp4",
+"order": 2
 },
 {
 "asset": "ce9f30ab05bcd63f140e4a76f9c9a3c4",
@@ -189,7 +201,8 @@
 "intro": false,
 "title": "Need a crawlspace looked at in Indy?",
 "type": "video/mp4",
-"file": "media/ce9f30ab05bcd63f140e4a76f9c9a3c4.mp4"
+"file": "media/ce9f30ab05bcd63f140e4a76f9c9a3c4.mp4",
+"order": 1
 }
 ]
 }

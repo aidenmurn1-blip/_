@@ -372,7 +372,7 @@ const media=(w,cls='')=>isVid(w)
 const playIc='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2600)};
 
-function sorted(){return works.filter(w=>!w.intro).sort((a,b)=>(String(b.date||'')).localeCompare(String(a.date||''))||(b.created||0)-(a.created||0))}
+function sorted(){return works.filter(w=>!w.intro).sort((a,b)=>((a.order??1e9)-(b.order??1e9))||(String(b.date||'')).localeCompare(String(a.date||''))||(b.created||0)-(a.created||0))}
 function shown(){const s=sorted();return filter==='all'?s:s.filter(w=>w.cat===filter)}
 
 function renderProfile(){
